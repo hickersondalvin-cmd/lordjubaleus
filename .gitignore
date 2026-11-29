@@ -1,0 +1,4 @@
+.venv/
+storage/
+config.toml
+.DS_Store

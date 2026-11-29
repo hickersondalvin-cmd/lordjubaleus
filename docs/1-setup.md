@@ -1,0 +1,54 @@
+# One-time setup
+
+You only do this once. It takes about 15 minutes.
+
+## 1. Get two free keys
+
+A "key" is a password-like code that lets the app use an online service.
+
+**An AI key, which writes your scripts.** Google Gemini has a free tier.
+1. Go to https://aistudio.google.com/apikey and sign in with Google.
+2. Click **Create API key** and copy it somewhere safe.
+
+**A Pexels key, which finds free video clips.**
+1. Go to https://www.pexels.com/api/ and make a free account.
+2. Click **Your API Key** and copy it.
+
+Never paste these keys into GitHub or share them publicly.
+
+## 2. Install MoneyPrinterTurbo
+
+**The easiest way is the desktop app.**
+
+| Your computer | Download | Then |
+| --- | --- | --- |
+| Mac (M1 or newer, macOS 14+) | [Mac download](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest/download/MoneyPrinterTurbo-Desktop-macos-arm64.zip) | Unzip it and open `MoneyPrinterTurbo.app` |
+| Windows | [Windows download](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest/download/MoneyPrinterTurbo-Desktop-windows-x64.zip) | Unzip the whole folder and double-click `MoneyPrinterTurbo.exe` |
+
+If the Mac says the app "can't be opened", right-click it, choose **Open**, then **Open** again.
+
+**Another way:** if the desktop app doesn't work, install [Python 3.11](https://www.python.org/downloads/) and double-click `scripts/start-mac.command` (Mac) or `scripts/start-windows.bat` (Windows) from this repo. It installs everything and opens the app in your browser.
+
+## 3. Put your keys in
+
+1. Open the app and click **Basic Settings** at the top to expand it.
+2. Set **LLM Provider** to **Gemini** and paste your Gemini key.
+3. Paste your Pexels key in the **Pexels API Key** box.
+4. Save.
+
+## 4. Pick Shorts settings once
+
+These settings work well for Shorts:
+
+| Setting | Choose |
+| --- | --- |
+| Video Aspect Ratio | **Portrait 9:16** |
+| Script language | **English** (or yours) |
+| Voice | `en-US-AndrewNeural` (male) or `en-US-AriaNeural` (female), both free |
+| Voice speed | **1.1 to 1.2** (Shorts feel better a little fast) |
+| Maximum Clip Duration | **3 seconds** (quick cuts keep people watching) |
+| Script Paragraph Count | **1** (about 30 to 45 seconds, safely under the 60-second limit) |
+| Subtitles | **On**, position **center** or **bottom** |
+| Background music | **Random**, volume about **0.2** |
+
+You're done. Next, see [Making a Short](2-making-a-short.md).
