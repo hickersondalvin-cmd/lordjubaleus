@@ -10,6 +10,11 @@ A "key" is a password-like code that lets the app use an online service.
 1. Go to https://aistudio.google.com/apikey and sign in with Google.
 2. Click **Create API key** and copy it somewhere safe.
 
+**Or DeepSeek instead of Gemini.** It's paid but very cheap, and a couple of dollars lasts a long time.
+1. Go to https://platform.deepseek.com, sign up, and add a few dollars under **Top up**.
+2. Open https://platform.deepseek.com/api_keys, click **Create new API key**, and copy it. It starts with `sk-`.
+3. In the app, set **LLM Provider** to **DeepSeek** and paste the key. Leave Base Url and Model Name empty, because the app fills them in.
+
 **A Pixabay key, which finds free video clips.**
 1. Go to https://pixabay.com/accounts/register/ and make a free account. Confirm your email.
 2. Go to https://pixabay.com/api/docs/ while signed in. Your key is shown in the green box under **Parameters** next to `key`. Copy it.
