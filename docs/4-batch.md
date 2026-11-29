@@ -9,12 +9,12 @@ This is optional and a little more technical. It uses the command-line version o
    Mac:
    ```
    source .venv/bin/activate
-   mpt cli --batch-file batch/tasks.example.jsonl --video-aspect 9:16 --voice-name en-US-AndrewNeural-Male
+   mpt cli --batch-file batch/tasks.example.jsonl --video-aspect 9:16 --voice-name en-US-AndrewNeural-Male --video-source pixabay
    ```
    Windows:
    ```
    .venv\Scripts\activate
-   mpt cli --batch-file batch\tasks.example.jsonl --video-aspect 9:16 --voice-name en-US-AndrewNeural-Male
+   mpt cli --batch-file batch\tasks.example.jsonl --video-aspect 9:16 --voice-name en-US-AndrewNeural-Male --video-source pixabay
    ```
 
 4. Your videos appear in the app's `storage/tasks` folder. You can make up to 100 per batch.

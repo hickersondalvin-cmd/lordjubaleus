@@ -10,9 +10,11 @@ A "key" is a password-like code that lets the app use an online service.
 1. Go to https://aistudio.google.com/apikey and sign in with Google.
 2. Click **Create API key** and copy it somewhere safe.
 
-**A Pexels key, which finds free video clips.**
-1. Go to https://www.pexels.com/api/ and make a free account.
-2. Click **Your API Key** and copy it.
+**A Pixabay key, which finds free video clips.**
+1. Go to https://pixabay.com/accounts/register/ and make a free account. Confirm your email.
+2. Go to https://pixabay.com/api/docs/ while signed in. Your key is shown in the green box under **Parameters** next to `key`. Copy it.
+
+(Pexels works too if you already have a key. It has paused new keys for now, so Pixabay is the default here.)
 
 Never paste these keys into GitHub or share them publicly.
 
@@ -33,7 +35,7 @@ If the Mac says the app "can't be opened", right-click it, choose **Open**, then
 
 1. Open the app and click **Basic Settings** at the top to expand it.
 2. Set **LLM Provider** to **Gemini** and paste your Gemini key.
-3. Paste your Pexels key in the **Pexels API Key** box.
+3. Under **Video Source Settings**, set the video source to **Pixabay** and paste your key in the **Pixabay API Key** box.
 4. Save.
 
 ## 4. Pick Shorts settings once
